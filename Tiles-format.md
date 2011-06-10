@@ -1,4 +1,4 @@
-Tiles for Kothic JS can be generated from PostGIS database by a script like [json_getter.py](http://code.google.com/p/kothic/source/browse/src/json_getter.py)
+Tiles for Kothic JS can be generated from osm2pgsql PostGIS database by a script like [json_getter.py](http://code.google.com/p/kothic/source/browse/src/json_getter.py)
 
 Tile names follow OSM scheme: tile /0/0/0.js contains whole world, tile /1/0/0.js contains left-upper corner of tile /0/0/0.js and so on (more info: [Slippy map tilenames](http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames))
 
@@ -12,6 +12,6 @@ All coordinates of features should be Spherical Mercator integers. To save bandw
 
 {"reprpoint":[5388,5976],"type":"Polygon","properties":{"landuse":"residential","name":"гостинный двор"},"coordinates":\[\[\[5380,5975],[5383,5985],[5397,5979],[5391,5968],[5380,5975]]]}
 
-Polygons have additional field "reprpoint", which stores coordinates of "representative point" that lies inside the source polygon. That point can be even outside of the tile.
+Polygons have additional field "reprpoint", which stores coordinates of "representative point" that lies inside the source polygon - a point where an icon or text should be drawn. That point can be even outside of the tile.
 
 If a polygon or a line crosses a tile boundary, it should be cropped to only contain points that lie inside or on boundary of a tile, but Kothic JS will automatically hide edges of polygon which lie on tile boundaries.
