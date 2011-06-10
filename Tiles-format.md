@@ -1,0 +1,17 @@
+Tiles for Kothic JS can be generated from PostGIS database by script like [json_getter.py](http://code.google.com/p/kothic/source/browse/src/json_getter.py)
+
+Tile names follow OSM scheme: tile /0/0/0.js contains whole world, tile /1/0/0.js contains left-upper corner of tile /0/0/0.js and so on (more info: [Slippy map tilenames](http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames))
+
+Tiles are JSONP-like and should follow this scheme:
+
+onKothicDataResponse({"features":[ _features list_ ], "bbox":[ _EPSG:4326 bounding box_ ], "granularity": _granularity_ }, _zoom_, _tile-x_, _tile_y_ )
+
+All coordinates of features should be Spherical Mercator integers. To save bandwidth and disk space, they are calculated to be relative to tile boundaries: [0,0] represents lower right corner, and [_granularity_, _granularity_] represents upper right.
+
+**Features list** contains features as JSON objects one by one, and are alike usual GeoJSON. 
+
+{"reprpoint":[5388,5976],"type":"Polygon","properties":{"landuse":"residential","name":"гостинный двор"},"coordinates":\[\[\[5380,5975],[5383,5985],[5397,5979],[5391,5968],[5380,5975]]]}
+
+Polygons have additional field "reprpoint", which stores coordinates of "representative point" that lies inside the source polygon. That point can be even outside of the tile.
+
+If a polygon or a line crosses tile boundary, it usually should be cropped to contain points that lie only inside or on boundary of a tile. Kothic JS will automatically hide edges of polygon which lie on tile boundaries.
