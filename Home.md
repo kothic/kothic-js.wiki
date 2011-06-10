@@ -4,6 +4,8 @@ Kothic JS — a full-featured JavaScript map rendering engine using HTML5 Canvas
 
 Features include:
 
+* rendering OpenStreetMap data on par with Mapnik
+
 * Support for [MapCSS](http://wiki.openstreetmap.org/wiki/MapCSS/0.2) (See [[How to prepare map style]])
 
 * Lightweight vector-based tiles (See [[Tiles format]])
