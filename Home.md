@@ -1,7 +1,6 @@
 Kothic JS — a full-featured JavaScript map rendering engine using HTML5 Canvas.
 
-[**Live demo**](http://kothic.org/js/)
-[![Kothic JS screenshot - Minsk - Click for live demo](http://latlon.org/~komzpa/screenshots/kothic/kothic1.png)](http://kothic.org/js/)
+[![Kothic JS screenshot - Minsk - Click for live demo](http://latlon.org/~komzpa/screenshots/kothic/kothic1.png)](http://kothic.org/js/)[**Live demo**](http://kothic.org/js/)
 
 
 Features include:
