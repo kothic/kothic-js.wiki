@@ -7,3 +7,10 @@
 Looks like Safari doesn't have public bug tracker. To send another, select "Report to Apple" in browser menu.
 
 * rotated text non-uniform font-weight (test case) http://osmosnimki.ru/kothic/text-rotate
+
+## Test cases
+Want to check whether your browser has one of those issues?
+
+* canvas rotated text non-uniform font-weight test case http://osmosnimki.ru/kothic/text-rotate
+* non-canvas webkit-only rotated text non-uniform font-weight test case http://osmosnimki.ru/kothic/text-rotate-nocanvas
+* globalAlpha based text opacity http://osmosnimki.ru/kothic/text-opacity
