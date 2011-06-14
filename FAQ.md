@@ -1,7 +1,4 @@
-**Where are bold fonts?**
+**The map is ugly!**
 
-Some browsers ignore font weight setting on canvas. Ping your browser's bugzillas.
+Have a look at [[Browser bugs]] page and try to find the one that suits you. If you can't find one, report a new one and add it to that page.
 
-**Why are labels non-transparent in my Chrome?**
-
-Add comments with your browser version to http://code.google.com/p/chromium/issues/detail?id=85725
