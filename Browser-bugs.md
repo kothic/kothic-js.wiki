@@ -1,14 +1,18 @@
 ## Chrome / Linux
+
 * text opacity http://code.google.com/p/chromium/issues/detail?id=85725 
 * rotated text non-uniform font-weight http://code.google.com/p/chromium/issues/detail?id=85984
-* slow rendering rime on GPU-canvas on Windows http://code.google.com/p/chromium/issues/detail?id=85762
+* slow rendering rime on GPU-canvas on Windows http://code.google.com/p/chromium/issues/detail?id=86287
 * **FIXED** broken antialiasing http://code.google.com/p/chromium/issues/detail?id=85762
+
 ## Safari / Windows
+
 Looks like Safari doesn't have public bug tracker. To send another, select "Report to Apple" in browser menu.
 
 * rotated text non-uniform font-weight (test case) http://osmosnimki.ru/kothic/text-rotate
 
 ## Test cases
+
 Want to check whether your browser has one of those issues?
 
 * canvas rotated text non-uniform font-weight test case http://osmosnimki.ru/kothic/text-rotate
