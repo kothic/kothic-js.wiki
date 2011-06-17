@@ -1,0 +1,18 @@
+1. grab json_getter.py together with python-based Kothic from http://code.google.com/p/kothic/source/checkout
+2. import database with osm2pgsql, according to Mapnik's manual: http://wiki.openstreetmap.org/wiki/Mapnik#osm2pgsql
+3. import coastline data to database:
+
+    shp2pgsql processed_p.shp coastlines |psql >/dev/null
+
+Alternatively, you can comment coastlines export out from the json_getter script (.extend() calls at the end)
+4. set up mod_rewrite redirection, to have cache:
+
+    RewriteEngine on
+    RewriteCond /var/www%{REQUEST_URI} !-f
+    RewriteRule ^vtile/([0-9]*)/([0-9]*)/([0-9]*).js /kothic-vtile?z=$1&x=$2&y=$3
+
+5. add kothic-vtile.sh wrapper CGI script (can probably be omitted if you change mod_rewrite rules above a bit):
+
+    #!/bin/sh
+    cd /home/gis/kothic/src
+    python json_getter.py
