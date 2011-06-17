@@ -2,7 +2,9 @@
 
 * text opacity http://code.google.com/p/chromium/issues/detail?id=85725 
 * rotated text non-uniform font-weight http://code.google.com/p/chromium/issues/detail?id=85984
-* slow rendering rime on GPU-canvas on Windows http://code.google.com/p/chromium/issues/detail?id=86287
+* slow rendering time on GPU-canvas on Windows http://code.google.com/p/chromium/issues/detail?id=86287
+* antialiased paths are overtesselated in Skia http://code.google.com/p/chromium/issues/detail?id=86488
+* Skia vertex buffer cache is missing frequently http://code.google.com/p/chromium/issues/detail?id=86490
 * **FIXED** broken antialiasing http://code.google.com/p/chromium/issues/detail?id=85762
 
 ## Safari / Windows
