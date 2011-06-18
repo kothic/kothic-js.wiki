@@ -14,6 +14,13 @@ Looks like Safari doesn't have public bug tracker. To send another, select "Repo
 
 * rotated text non-uniform font-weight (test case) http://osmosnimki.ru/kothic/text-rotate
 
+## Opera / Windows
+
+Opera doesn't seem to have public bug tracker. To report a problem with a web site, go to Menu - Help - Report a Site Problem.
+
+* Opera 11.5 labs with OpenGL acceleration (build 24661) - broken canvas antialiasing;
+* Opera 11.5 beta build 1040 - text for some labels is blurry.
+
 ## Test cases
 
 Want to check whether your browser has one of those issues?
