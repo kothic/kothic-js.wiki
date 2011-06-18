@@ -21,6 +21,10 @@ Opera doesn't seem to have public bug tracker. To report a problem with a web si
 * Opera 11.5 labs with OpenGL acceleration (build 24661) - broken canvas antialiasing;
 * Opera 11.5 beta build 1040 - text for some labels is blurry.
 
+## Firefox
+
+* Slow text rendering https://bugzilla.mozilla.org/show_bug.cgi?id=527386
+
 ## Test cases
 
 Want to check whether your browser has one of those issues?
