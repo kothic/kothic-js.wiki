@@ -1,7 +1,8 @@
 ## Chrome
 
 * text opacity http://code.google.com/p/chromium/issues/detail?id=85725 
-* webkit - text opacity https://bugs.webkit.org/show_bug.cgi?id=62988
+* **FIXED** webkit - text opacity https://bugs.webkit.org/show_bug.cgi?id=62988
+* rewrite Font::drawGlyphs for Skia on Chrome ports https://bugs.webkit.org/show_bug.cgi?id=62989
 * rotated text non-uniform font-weight http://code.google.com/p/chromium/issues/detail?id=85984
 * slow rendering time on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86287
 * antialiased paths are overtesselated in Skia http://code.google.com/p/chromium/issues/detail?id=86488
