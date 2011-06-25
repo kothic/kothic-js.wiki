@@ -5,7 +5,7 @@
 * rewrite Font::drawGlyphs for Skia on Chrome ports https://bugs.webkit.org/show_bug.cgi?id=62989
 * rotated text non-uniform font-weight http://code.google.com/p/chromium/issues/detail?id=85984
 * slow rendering time on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86287
-* antialiased paths are overtesselated in Skia http://code.google.com/p/chromium/issues/detail?id=86488
+* **WONTFIX** antialiased paths are overtesselated in Skia http://code.google.com/p/chromium/issues/detail?id=86488
 * Skia vertex buffer cache is missing frequently http://code.google.com/p/chromium/issues/detail?id=86490
 * Overlapping letters disappear on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86621
 * **FIXED** broken antialiasing http://code.google.com/p/chromium/issues/detail?id=85762
