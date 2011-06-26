@@ -1,6 +1,6 @@
 Kothic-JS use [MapCSS](http://wiki.openstreetmap.org/wiki/MapCSS) for map styling. If you want to prepare JS style for your map, follow this instruction.
 
-1. Get (or create) MapCSS file. For example, you have a style file named awesome.mapcss
+1. [Get](http://code.google.com/p/kothic/source/browse/#hg%2Fsrc%2Fstyles) (or create) MapCSS file. For example, you have a style file named awesome.mapcss
 2. If you want to generate CSS sprite, get all images mentioned in your style to one directory. For example, you put it to `icons/`
 3. Run MapCSS to JS converter `python scripts/mapcss_converter.py --mapcss awesome.mapcss --icons icons`
 4. Upload `awesome.js` and `awesome.png` to your server. 
