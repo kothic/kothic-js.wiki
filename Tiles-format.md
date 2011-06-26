@@ -1,5 +1,7 @@
 Tiles for Kothic JS can be generated from osm2pgsql PostGIS database by a script like [json_getter.py](http://code.google.com/p/kothic/source/browse/src/json_getter.py)
 
+See [[json_getter-setup]] for an setup howto.
+
 An example set of tiles is hosted on http://osmosnimki.ru/vtile/ - please don't use it heavily-loaded projects for now.
 
 Tile names follow OSM scheme: tile /0/0/0.js contains whole world, tile /1/0/0.js contains left-upper corner of tile /0/0/0.js and so on (more info: [Slippy map tilenames](http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames))
