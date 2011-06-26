@@ -1,13 +1,13 @@
 1. grab json_getter.py together with python-based Kothic from http://code.google.com/p/kothic/source/checkout
     hg clone https://kothic.googlecode.com/hg/ kothic
-    cp kpothic/src vtile/
+    cp kpothic/src /var/www/vtile/
 
 2. install dependencies 
     apt-get install twms python-psycopg2
 
    if twms not in our repository (its currently only in debian testing) install it manually: 
     hg clone https://twms.googlecode.com/hg/ twms
-    cp twms/twms vtile/
+    cp twms/twms /var/www/vtile/
 
 3. import database with osm2pgsql, according to Mapnik's manual: http://wiki.openstreetmap.org/wiki/Mapnik#osm2pgsql
 4. import coastline data to database: 
