@@ -12,7 +12,7 @@ onKothicDataResponse({"features":[ _features list_ ], "bbox":[ _EPSG:4326 boundi
 
 All coordinates of features should be Spherical Mercator integers. To save bandwidth and disk space, they are calculated to be relative to tile boundaries: [0,0] represents lower right corner, and [_granularity_, _granularity_] represents upper right.
 
-**Features list** contains features as JSON objects one by one, and are alike usual GeoJSON. 
+**Features list** contains features as JSON objects one by one, and are alike [usual GeoJSON](http://geojson.org/geojson-spec.html#appendix-a-geometry-examples). 
 
 {"reprpoint":[5388,5976],"type":"Polygon","properties":{"landuse":"residential","name":"гостинный двор"},"coordinates":\[\[\[5380,5975],[5383,5985],[5397,5979],[5391,5968],[5380,5975]]]}
 
