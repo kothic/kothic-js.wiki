@@ -13,8 +13,13 @@
 ## Safari / Windows
 
 Looks like Safari doesn't have public bug tracker. To send another, select "Report to Apple" in browser menu.
+If you have an apple dev account (even free), bugs can be reported to bugreport.apple.com
 
 * rotated text non-uniform font-weight (test case) http://osmosnimki.ru/kothic/text-rotate
+
+## Safari / Mac
+
+* Purple area labels are not rendered semi-transparent.
 
 ## Opera / Windows
 
