@@ -5,7 +5,7 @@
 2. install dependencies 
     apt-get install twms python-psycopg2
 
-   if twms not in our repository (its currently only in debian testing) install it manually: 
+   if twms not in the repository of your distribution (its currently only in debian testing) install it manually: 
     hg clone https://twms.googlecode.com/hg/ twms
     cp twms/twms /var/www/vtile/
 
