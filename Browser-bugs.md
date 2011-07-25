@@ -23,10 +23,10 @@ If you have an apple dev account (even free), bugs can be reported to bugreport.
 
 ## Opera / Windows
 
-Opera doesn't seem to have public bug tracker. To report a problem with a web site, go to Menu - Help - Report a Site Problem.
+Opera doesn't seem to have public bug tracker. To report a problem, go to https://bugs.opera.com/wizard/
 
-* Opera 11.50 labs with OpenGL acceleration (build 24661) - broken canvas antialiasing;
-* Opera 11.50 - text for some labels is blurry. DSK-343321
+* Opera 11.50.1074 - text for some labels is blurry. DSK-343321
+* Opera 11.50.24661 labs with OpenGL - broken canvas antialiasing. DSK-343323
 
 ## Firefox
 
