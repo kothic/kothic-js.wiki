@@ -2,6 +2,7 @@
 
 * Overlapping letters disappear on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86621
 * slow rendering time on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86287
+* slow rendering on non-GPU canvas http://code.google.com/p/chromium/issues/detail?id=91200
 * rotated text non-uniform font-weight http://code.google.com/p/chromium/issues/detail?id=85984
 * rewrite Font::drawGlyphs for Skia on Chrome ports https://bugs.webkit.org/show_bug.cgi?id=62989
 * Skia vertex buffer cache is missing frequently http://code.google.com/p/chromium/issues/detail?id=86490
