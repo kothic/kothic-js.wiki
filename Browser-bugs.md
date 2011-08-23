@@ -1,5 +1,6 @@
 ## Chrome
 
+* Chashes in new Chrome http://code.google.com/p/chromium/issues/detail?id=93862
 * Overlapping letters disappear on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86621
 * slow rendering time on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86287
 * slow rendering on non-GPU canvas http://code.google.com/p/chromium/issues/detail?id=91200
