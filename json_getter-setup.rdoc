@@ -20,8 +20,8 @@
     Options +ExecCGI
     AddHandler cgi-script .py
     RewriteEngine on
-    RewriteCond /var/www/vtile/%{REQUEST_URI} !-f
-    RewriteRule ^([0-9]*)/([0-9]*)/([0-9]*).js json_getter.py?z=$1&x=$2&y=$3
+    RewriteCond /var/www/%{REQUEST_URI} !-f
+    RewriteRule ^vtile/([0-9]+)/([0-9]+)/([0-9]+)\.js vtile/json_getter.py?z=$1&x=$2&y=$3
     </Directory>
    don't forget to enable the rewrite module
     a2enmod rewrite
