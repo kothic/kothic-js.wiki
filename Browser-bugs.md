@@ -15,9 +15,12 @@
 ## Safari / Windows
 
 Looks like Safari doesn't have public bug tracker. To send another, select "Report to Apple" in browser menu.
+
 If you have an apple dev account (even free), bugs can be reported to bugreport.apple.com
 
-* rotated text non-uniform font-weight (test case) http://osmosnimki.ru/kothic/text-rotate
+Вvelopment of Safari for Windows discontinued.
+
+* **NOT ACTUAL** rotated text non-uniform font-weight (test case) http://osmosnimki.ru/kothic/text-rotate
 
 ## Safari / Mac
 
@@ -26,6 +29,7 @@ If you have an apple dev account (even free), bugs can be reported to bugreport.
 ## Opera / Windows
 
 Opera doesn't seem to have public bug tracker. To report a problem, go to https://bugs.opera.com/wizard/
+
 Since version 14 Opera moves from Presto to Blink engine.
 
 * **NOT ACTUAL** DSK-343323 broken canvas antialiasing. ( 11.50.24661 labs with OpenGL)
