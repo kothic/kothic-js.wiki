@@ -45,7 +45,7 @@ Since version 14 Opera moves from Presto to Blink engine.
 * Slow text rendering https://bugzilla.mozilla.org/show_bug.cgi?id=527386
 
 ## Internet Explorer 10
-* bad charset (cp1251 instead of utf-8) https://connect.microsoft.com/IE/feedback/details/676961/kothic-org-js-wrong-map-character-set-if-tiles-served-from-cache
+* **WONTFIX** bad charset (cp1251 instead of utf-8) https://connect.microsoft.com/IE/feedback/details/676961/kothic-org-js-wrong-map-character-set-if-tiles-served-from-cache
 
 ## Test cases
 
