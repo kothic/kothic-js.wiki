@@ -27,4 +27,6 @@ fill, fill-color, fill-opacity, fill-image
 ## Classes
 
 # Eval expressions
-Eval expressions syntax was implemented according to [Eval Syntax Specification](http://wiki.openstreetmap.org/wiki/MapCSS/0.2/eval). All built-in functions are supported: **tag**, **prop**, **cond**, **any**, **max**, **min**, **int**, **num**, **metric**, **zmetric**, **sqrt**.
+Eval expressions syntax was implemented according to [Eval Syntax Specification](http://wiki.openstreetmap.org/wiki/MapCSS/0.2/eval). All built-in functions but **cond** are supported: **tag**, **prop**, **any**, **max**, **min**, **int**, **num**, **metric**, **zmetric**, **sqrt**. For **cond** you can directly evaluate the expression in Javascript, there is no need for a builtin function.
+
+Also several [**list** functions](http://wiki.openstreetmap.org/wiki/MapCSS/0.2/Proposal_lists) inside eval are supported: **split**, **get**, **set**, **count**, **list**, **join**, **append**, **contains**, **sort**, **reverse**.
