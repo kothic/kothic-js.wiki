@@ -3,8 +3,8 @@
 * **ARCHIVED** Chashes in new Chrome http://code.google.com/p/chromium/issues/detail?id=93862
 
 
-* rewrite Font::drawGlyphs for Skia on Chrome ports https://bugs.webkit.org/show_bug.cgi?id=62989
-* Skia vertex buffer cache is missing frequently http://code.google.com/p/chromium/issues/detail?id=86490
+* **WONTFIX** rewrite Font::drawGlyphs for Skia on Chrome ports https://bugs.webkit.org/show_bug.cgi?id=62989
+* **FIXED** Skia vertex buffer cache is missing frequently http://code.google.com/p/chromium/issues/detail?id=86490
 
 * **WONTFIX** antialiased paths are overtesselated in Skia http://code.google.com/p/chromium/issues/detail?id=86488
 * **WONTFIX** Overlapping letters disappear on GPU-canvas http://code.google.com/p/chromium/issues/detail?id=86621
