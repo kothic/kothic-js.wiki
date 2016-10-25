@@ -1,6 +1,6 @@
 ## Chrome
 
-* **ARCHIVED** Chashes in new Chrome http://code.google.com/p/chromium/issues/detail?id=93862
+* **ARCHIVED** Crashes in new Chrome http://code.google.com/p/chromium/issues/detail?id=93862
 
 
 * **WONTFIX** rewrite Font::drawGlyphs for Skia on Chrome ports https://bugs.webkit.org/show_bug.cgi?id=62989
