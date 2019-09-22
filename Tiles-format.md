@@ -1,4 +1,4 @@
-Tiles for Kothic JS can be generated from osm2pgsql PostGIS database by a script like [json_getter.py](http://code.google.com/p/kothic/source/browse/src/json_getter.py)
+Tiles for Kothic JS can be generated from osm2pgsql PostGIS database by a script like [json_getter.py](https://github.com/kothic/kothic/blob/master/src/json_getter.py)
 
 See [[json_getter-setup]] for an setup howto.
 
