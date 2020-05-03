@@ -6,7 +6,7 @@ An example set of tiles is hosted on http://osmosnimki.ru/vtile/ - please don't 
 
 Tile names follow OSM scheme: tile /0/0/0.js contains whole world, tile /1/0/0.js contains left-upper corner of tile /0/0/0.js and so on (more info: [Slippy map tilenames](http://wiki.openstreetmap.org/wiki/Slippy_map_tilenames))
 
-As of May 2020 (post-Leaflet 1.x compatibility), tiles are GeoJSON (but using Spherical Mercator as described below) and should follow this scheme:
+As of May 2020 (post-Leaflet 1.x compatibility), tiles are GeoJSON-like (but without a 'geometry' property, and using Spherical Mercator as described below) and should follow this scheme:
 {"features":[ _features list_ ], "bbox":[ _EPSG:4326 bounding box_ ], "granularity": _granularity_ }
 
 All coordinates of features should be Spherical Mercator integers. To save bandwidth and disk space, they are calculated to be relative to tile boundaries: [0,0] represents lower right corner, and [_granularity_, _granularity_] represents upper right.
